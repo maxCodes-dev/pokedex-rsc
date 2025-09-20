@@ -12,9 +12,13 @@
     "@react-router/node": "^7.7.1",
     "@react-router/serve": "^7.7.1",
     "isbot": "^5.1.27",
+    "lucide-react": "^0.544.0",
+    "pokedex-promise-v2": "^4.2.1",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-router": "^7.7.1"
+    "react-router": "^7.7.1",
+    "vite-plugin-devtools-json": "^1.0.0",
+    "vite-plugin-rsc": "^0.0.0-alpha.0"
   },
   "devDependencies": {
     "@react-router/dev": "^7.7.1",

@@ -1,0 +1,51 @@
+.pokemon-info {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.pokemon-info > hgroup > p {
+  font-size: 1.2em;
+  text-align: center;
+}
+
+.pokemon-info h1 {
+  text-transform: capitalize;
+}
+
+.viewer-sprite {
+  width: 70%;
+  image-rendering: pixelated;
+  border: solid 3px currentColor;
+  /* grid-area: sprite; */
+}
+
+.pokemon-info > div.types {
+  justify-self: start;
+  grid-area: types;
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 8px;
+  margin: 8px;
+}
+
+.pokemon-info > .types > .type-icon {
+  height: 1.5rem;
+  image-rendering: pixelated;
+}
+
+.pokemon-info > .types > div.type-loading {
+  height: 1.5rem;
+  width: calc(1.5rem * 2.5rem);
+  background: linear-gradient(-45deg, #eefb 40%, #fafaffbb 50%, #eefb 60%);
+  background-size: 300%;
+  background-position-x: 100%;
+  animation: shimmer 1s infinite linear;
+}
+
+@media (min-width: 55rem) {
+  .pokemon-info {
+    float: left;
+    width: 35%;
+  }
+}

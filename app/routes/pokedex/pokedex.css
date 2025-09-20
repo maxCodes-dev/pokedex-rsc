@@ -1,0 +1,40 @@
+.pokedex {
+  --columns: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 11rem);
+  padding: 8px;
+  gap: 16px;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.pokemon-loading {
+  height: 13.5rem;
+  width: 11rem;
+  background: linear-gradient(-45deg, #eefb 40%, #fafaffbb 50%, #eefb 60%);
+  background-size: 300%;
+  background-position-x: 100%;
+  animation: shimmer 1s infinite linear;
+  border-radius: 16px;
+}
+
+@keyframes shimmer {
+  to {
+    background-position-x: 0%;
+  }
+}
+
+@media (min-width: 37.5rem) {
+  .pokedex {
+    --columns: 3;
+  }
+}
+
+@media (min-width: 55rem) {
+  .pokedex {
+    --columns: 6;
+    width: 100%;
+    /* gap: 32px; */
+    /* padding: 25px; */
+  }
+}
